@@ -3,8 +3,8 @@
 ## SPRINT MVP — EXPORTAÇÃO BRASILEIRA (MDIC, 2019–2026)
 
 # Francisco Carlos Lourenço da Silva Almeida 
-Google Colab: link 
-Repositório GitHub: 
+**Google Colab:** link a disponibilizar após a configuração e o teste de execução.
+**Repositório GitHub:** https://github.com/ChicoCarlos/exportacoes-brasileiras-2019-2026
 
 **Documento de escopo, perguntas, objetivos e procedimentos analíticos.** A seção 1 apresenta o plano de pesquisa; as seções 2 a 5 documentam as variáveis, o ambiente, os diagnósticos executados e as decisões de preparação. Verificações internas não certificam a completude econômica dos arquivos nem substituem a conciliação externa. Utiliza-se **valor financeiro exportado**, e não volume físico, para designar `VL_FOB`.
 
@@ -137,8 +137,8 @@ Foram usadas as seguintes dependências no processo de análise dos dados. As ve
 
 | Dependência | Versão registrada | Utilização |
 |---|---|---|
-| Python | 3.14.4 | Scripts e notebooks. |
-| pandas | 3.1.1 | Leitura, validação, cruzamentos e agregação. |
+| Python | 3.15.4 | Scripts e notebooks. |
+| pandas | 3.1.2 | Leitura, validação, cruzamentos e agregação. |
 | NumPy | 2.5.5 | Operações numéricas, quantis e verificações. |
 | Matplotlib | 3.11.2 | Sete conjuntos de figuras H1/H2. |
 | openpyxl | 3.1.5 | Escrita e leitura das planilhas. |
@@ -160,7 +160,7 @@ A validação inicial utiliza blocos de até 500.000 linhas; os notebooks e o di
 | `03_analise_exportacoes_h1_h2.ipynb` | Janelas temporais, participações, CR5/CR10/HHI, contribuições e gráficos. |
 | `04_diagnostico_exploratorio.py` | Primeiras linhas, tipos, ausências, duplicidades entre blocos, quartis, dispersão e extremos. |
 
-Na raiz do pacote extraído, `python executar.py --etapa exploracao` reproduz o diagnóstico complementar; `python executar.py --etapa todas` executa as quatro etapas. O script 04 depende do script 01 na mesma pasta. Na pasta desta conversa, pode-se executar `python co-scientist-outputs/inferencia-estatistica/04_diagnostico_exploratorio.py --entrada uploads`.
+Na raiz do pacote extraído, `python executar.py --etapa exploracao` reproduz o diagnóstico complementar; `python executar.py --etapa todas` executa as quatro etapas. O script 04 depende do script 01 na mesma pasta.
 
 As planilhas H1/H2 e de investigação contêm fórmulas recalculadas no LibreOffice para distribuição. O diagnóstico complementar importa estatísticas calculadas sobre os CSVs e usa fórmulas para média, IQR e limites. openpyxl não avalia fórmulas. Após regenerar planilhas, abri-las e salvá-las no Excel/LibreOffice atualiza seus valores armazenados; os resultados calculados em Python não dependem desse recálculo.
 

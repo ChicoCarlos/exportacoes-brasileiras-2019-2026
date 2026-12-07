@@ -60,7 +60,9 @@ A contribuição absoluta de cada SH4 para a variação de 2020 foi definida com
 
 ### 2.5 Ambiente computacional e reprodução
 
-A execução da análise foi realizada em Python 3.14.4. O pandas 3.1.1 foi utilizado para leitura, validação e agregação dos dados; o NumPy 2.5.5, para operações numéricas e verificações de consistência; o Matplotlib 3.11.2, para geração das figuras; e o openpyxl 3.1.5, para escrita e leitura das planilhas Excel. O processamento inicial de validação utilizou blocos de até 500.000 linhas, e os notebooks de investigação e análise utilizaram blocos de até 250.000 linhas. Esses parâmetros limitaram o tamanho de cada bloco, sem selecionar uma amostra dos registros.
+A execução da análise foi realizada em Python 3.15.4. O pandas 3.1.1 foi utilizado para leitura, validação e agregação dos dados; o NumPy 2.5.5, para operações numéricas e verificações de consistência; o Matplotlib 3.1.2, para geração das figuras; e o openpyxl 3.1.5, para escrita e leitura das planilhas Excel. O processamento inicial de validação utilizou blocos de até 500.000 linhas, e os notebooks de investigação e análise utilizaram blocos de até 250.000 linhas. Esses parâmetros limitaram o tamanho de cada bloco, sem selecionar uma amostra dos registros.
+
+As versões de Python e pandas informadas correspondem ao registro da execução salva no notebook de análise H1/H2 em 7 de dezembro de 2026.
 
 O lançador do projeto utilizou nbformat 5.11.1 e nbclient 0.11.0 para executar os notebooks em kernels novos. As versões principais do processamento foram registradas nas abas `Ambiente` e nos notebooks. Os hashes das entradas foram conferidos antes e depois das etapas que os registraram. As versões exatas desta execução foram distinguidas das faixas de instalação permitidas no `requirements.txt`; uma instalação futura dentro dessas faixas não implica um ambiente idêntico.
 
@@ -144,7 +146,7 @@ Esses resultados constituem uma descrição reproduzível do conjunto processado
 
 O pacote `exportacoes-brasileiras-2019-2026.zip` reúne os CSVs fornecidos, o script de validação e os notebooks comentados. As entradas ficam em `dados/brutos/`, os notebooks em `notebooks/` e os resultados em `resultados/`. O código que gera as sete figuras está no notebook `03_analise_exportacoes_h1_h2.ipynb`, a partir do BLOCO 6. As planilhas registram os hashes e as versões do ambiente. O `.gitignore` mantém os dados brutos fora do versionamento por padrão.
 
-Até que o projeto seja avaliado não será criado um endereço público, DOI ou repositório remoto. As condições de acesso aos dados e a licença do código deverão ser definidas antes da divulgação. As datas originais de extração permanecem não informadas. 
+O código, os notebooks, a documentação e os resultados do projeto estão disponíveis em https://github.com/ChicoCarlos/exportacoes-brasileiras-2019-2026. O código de autoria do projeto está sob licença MIT, conforme o arquivo LICENSE; essa licença não se estende automaticamente aos dados ou a materiais de terceiros. Os CSVs brutos não estão incluídos no repositório e devem ser disponibilizados separadamente em dados/brutos/, conforme as orientações do README. O artigo permanece como minuta em revisão, não submetida e não publicada academicamente. A disponibilização do projeto no GitHub não equivale à publicação científica do artigo. As datas originais de extração dos dados permanecem não informadas.
 
 ## Figuras associadas
 

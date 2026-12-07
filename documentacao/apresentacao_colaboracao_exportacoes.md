@@ -13,7 +13,7 @@ As perguntas centrais são como a concentração dos destinos evoluiu no períod
 
 ## O que já foi produzido
 
-O pacote reúne os 15 CSVs recebidos, um script de validação, dois notebooks executados e três planilhas. Sete conjuntos de figuras descrevem a série mensal e os totais disponíveis, os acumulados comparáveis, os destinos líderes, os indicadores CR5/CR10/HHI, os principais SH2/SH4, a composição dos produtos líderes e as contribuições dos SH4 para a variação de 2020 contra 2019.
+O pacote completo para reprodução local reúne os 15 CSVs recebidos, dois scripts de processamento — validação inicial e diagnóstico exploratório —, um lançador de execução, dois notebooks executados e quatro planilhas. O repositório GitHub contém o código, a documentação e os resultados, mas não inclui os CSVs brutos. Sete conjuntos de figuras descrevem a série mensal e os totais disponíveis, os acumulados comparáveis, os destinos líderes, os indicadores CR5/CR10/HHI, os principais SH2/SH4, a composição dos produtos líderes e as contribuições dos SH4 para a variação de 2020 contra 2019.
 
 O processamento cobre 12.153.471 registros. Os arquivos originais foram preservados, inclusive os registros com FOB zero. Sete ocorrências com pendência de correspondência SH6, somando US$ 12.396, foram mantidas. As agregações por destino, SH2 e SH4 conservam o valor FOB total de cada mês. Os notebooks registram hashes das entradas e versões das bibliotecas.
 
@@ -33,9 +33,9 @@ Convidam-se pesquisadores interessados em comércio exterior, estatística aplic
 
 ## Como participar
 
-Após a disponibilização de um repositório pelo autor, a colaboração poderá ser organizada por *issues* e *pull requests*. Cada proposta deverá informar a pergunta abordada, os arquivos utilizados e os critérios de validação. Alterações metodológicas deverão preservar a rastreabilidade dos dados e identificar o efeito sobre os resultados anteriores.
+O repositório está disponível em https://github.com/ChicoCarlos/exportacoes-brasileiras-2019-2026. As propostas de colaboração podem ser apresentadas por issues e pull requests. Cada proposta deverá informar a pergunta abordada, os arquivos utilizados e os critérios de validação. Alterações metodológicas deverão preservar a rastreabilidade dos dados e identificar o efeito sobre os resultados anteriores.
 
-**Endereço do repositório e canal de contato:** a informar pelo autor antes da divulgação pública. Nenhum endereço foi criado ou publicado automaticamente.
+Repositório e canal para propostas de colaboração: https://github.com/ChicoCarlos/exportacoes-brasileiras-2019-2026. Utilize as issues para apresentar sugestões, dúvidas ou propostas de contribuição.
 
 O arquivo ZIP contém o conjunto completo para reprodução local. O `.gitignore` exclui os dados brutos do versionamento; quem acessar somente o GitHub precisará obter os CSVs e disponibilizá-los na pasta indicada no README. Uma nova extração do MDIC pode divergir da utilizada neste projeto. O acesso público ao código, a redistribuição dos dados e a licença devem ser definidos e conferidos pelo autor antes da divulgação.
 
