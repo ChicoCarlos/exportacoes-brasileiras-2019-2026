@@ -1,0 +1,11 @@
+# Python 3.12 ou superior; a montagem foi testada com Python 3.14.
+# Faixas de compatibilidade: versões exatas da execução ficam nas planilhas/notebooks.
+pandas>=2.2,<4
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+openpyxl>=3.1,<4
+nbformat>=5.10,<6
+nbclient>=0.10,<1
+ipykernel>=6.29,<8
+ipython>=8,<10
+jupyter-client>=8.6,<9

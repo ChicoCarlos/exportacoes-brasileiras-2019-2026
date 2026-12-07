@@ -1,0 +1,29 @@
+# Ambiente Python e caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Dados brutos: acompanham o ZIP, mas NÃO devem ir para o GitHub.
+/dados/brutos/*
+!/dados/brutos/.gitkeep
+
+# Consolidação opcional, que também pode superar o limite do GitHub.
+/resultados/EXP_2019_2026.csv
+
+# Temporários, arquivos de bloqueio e outros pacotes
+~$*
+.analise_*.xlsx
+.sh_*.xlsx
+.controle_*.xlsx
+.exportacoes_*.csv
+*.zip
+.DS_Store
+Thumbs.db
+
+# Credenciais e configurações pessoais
+.env
+.env.*
+!.env.example
