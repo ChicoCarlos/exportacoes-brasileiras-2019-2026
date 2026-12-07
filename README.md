@@ -49,6 +49,7 @@ A instalação requer acesso à internet. A análise, depois das dependências i
 ```text
 exportacoes-brasileiras-2019-2026/
 ├── README.md
+├── LICENSE
 ├── requirements.txt
 ├── .gitignore
 ├── executar.py
@@ -132,7 +133,7 @@ Os arquivos são cópias byte a byte dos recebidos; não foram corrigidos, filtr
 
 Quem clonar apenas o GitHub precisará obter os CSVs e colocá-los em `dados/brutos/`. A fonte declarada é a [base bruta do MDIC/Comex Stat](https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/estatisticas/base-de-dados-bruta). Uma nova extração pode divergir do conjunto deste ZIP; compare os hashes e registre sua data de obtenção. **As datas originais de extração e as versões históricas dos cadastros deste conjunto não foram informadas.** Este pacote não substitui essa verificação nem fornece um download automático do mesmo recorte.
 
-Não foi atribuída automaticamente uma licença ao seu código. Antes de disponibilizar o repositório publicamente, escolha uma licença para o que for de sua autoria e confira as condições aplicáveis aos dados e materiais de terceiros.
+O código de autoria deste projeto está sob a licença MIT; consulte [LICENSE](LICENSE). Essa licença não se estende automaticamente aos dados ou a outros materiais de terceiros. Os CSVs brutos não são distribuídos pelo GitHub; antes de republicar resultados ou materiais derivados, confira as condições aplicáveis à fonte.
 
 ## Usar no Google Colab
 
