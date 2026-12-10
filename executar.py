@@ -3,6 +3,7 @@
 """Lançador do projeto; não mantém cópias paralelas da lógica dos notebooks.
 
 python executar.py --verificar
+python executar.py --baixar-dados
 python executar.py --etapa analise
 python executar.py --etapa todas
 
@@ -21,7 +22,7 @@ NOMES = [f"EXP_{a}.csv" for a in range(2019, 2027)] + [
     "NCM.csv", "NCM_SH.csv", "PAIS.csv", "PAIS_BLOCO.csv",
     "UF.csv", "UF_MUN.csv", "URF.csv",
 ]
-MODULOS = ["pandas", "numpy", "matplotlib", "openpyxl", "nbformat",
+MODULOS = ["pandas", "numpy", "matplotlib", "openpyxl", "requests", "nbformat",
            "nbclient", "ipykernel", "IPython", "jupyter_client"]
 
 
@@ -78,15 +79,30 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--etapa", choices=["validacao", "correspondencia", "analise", "exploracao", "todas"],
                    default="analise", help="Etapa executada; padrão: analise.")
-    p.add_argument("--verificar", action="store_true", help="Só verificar arquivos e dependências.")
+    p.add_argument("--verificar", action="store_true", help="Só verificar arquivos e dependências; não baixa dados.")
+    p.add_argument("--baixar-dados", action="store_true", help="Obter/conferir os 15 CSVs e encerrar, sem executar a análise.")
     p.add_argument("--timeout", type=int, default=1800,
                    help="Tempo máximo por célula em segundos; padrão: 1800.")
     args = p.parse_args()
     if args.timeout < 1:
         p.error("--timeout deve ser positivo.")
+    if args.verificar and args.baixar_dados:
+        p.error("Escolha --verificar ou --baixar-dados, não ambos.")
+    if args.verificar:
+        return 0 if verificar() else 1
+    if any(importlib.util.find_spec(n) is None for n in MODULOS):
+        verificar()
+        return 1
+    # O GitHub não contém os CSVs: preparar a versão exata antes de qualquer etapa.
+    try:
+        subprocess.run([sys.executable, str(RAIZ / "scripts" / "baixar_dados.py"),
+                        "--destino", str(DADOS), "--cache", str(RAIZ / ".cache_exportacoes")],
+                       cwd=RAIZ, check=True)
+    except subprocess.CalledProcessError:
+        return 1
     if not verificar():
         return 1
-    if args.verificar:
+    if args.baixar_dados:
         return 0
     if args.etapa in ("validacao", "todas"):
         subprocess.run([sys.executable,
