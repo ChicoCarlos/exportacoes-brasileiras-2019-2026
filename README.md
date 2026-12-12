@@ -8,7 +8,7 @@
 
 | O que você deseja fazer | Onde acessar |
 |---|---|
-| Acompanhar e executar a análise principal | [Abrir o notebook compartilhado no Google Colab](https://colab.research.google.com/drive/1qjAkgYOtIP6Zdx-kZkUOwwFIj5xvb7a7) |
+| Acompanhar e executar a análise principal | [Abrir o notebook compartilhado no Google Colab](https://colab.research.google.com/drive/1An_6jb56Psbfb0zoovOJiiv324z6I42J) |
 | Consultar a cópia versionada do notebook | [exportacoes_colab_comentado.ipynb](exportacoes_colab_comentado.ipynb) |
 | Executar a cópia do GitHub no Colab | [Abrir pelo GitHub](https://colab.research.google.com/github/ChicoCarlos/exportacoes-brasileiras-2019-2026/blob/master/exportacoes_colab_comentado.ipynb) |
 | Ler o contexto, o dicionário e os procedimentos extensos | [projeto_perguntas_objetivos.md](documentacao/projeto_perguntas_objetivos.md) |

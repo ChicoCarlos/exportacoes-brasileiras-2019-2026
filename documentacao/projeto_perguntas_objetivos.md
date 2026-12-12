@@ -3,7 +3,7 @@
 ## SPRINT MVP — EXPORTAÇÃO BRASILEIRA (MDIC, 2019–2026)
 
 # Francisco Carlos Lourenço da Silva Almeida 
-**Google Colab:** https://colab.research.google.com/drive/1qjAkgYOtIP6Zdx-kZkUOwwFIj5xvb7a7
+**Google Colab:** https://colab.research.google.com/drive/1An_6jb56Psbfb0zoovOJiiv324z6I42J
 **Repositório GitHub:** https://github.com/ChicoCarlos/exportacoes-brasileiras-2019-2026
 
 **Documento de escopo, perguntas, objetivos e procedimentos analíticos.** A seção 1 apresenta o plano de pesquisa; as seções 2 a 5 documentam as variáveis, o ambiente, os diagnósticos executados e as decisões de preparação. Verificações internas não certificam a completude econômica dos arquivos nem substituem a conciliação externa. Utiliza-se **valor financeiro exportado**, e não volume físico, para designar `VL_FOB`.
